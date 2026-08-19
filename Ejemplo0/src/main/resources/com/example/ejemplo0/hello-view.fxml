@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.ejemplo0.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+    </padding>
+
+    <Label fx:id="lblFirstName" text="Pone tu Nombre"/>
+    <TextField fx:id="tfFirstName" layoutX="100.0" layoutY="80.0" prefWidth="250" promptText="Juan"/>
+
+    <Label fx:id="lblLastName" text="Pone tu Apellido"/>
+    <TextField fx:id="tfLastName" layoutX="100.0" layoutY="80.0" prefWidth="250" promptText="Lopez"/>
+
+    <Label fx:id="lblEmail" text="Pone tu Email"/>
+    <TextField fx:id="Email" layoutX="100.0" layoutY="80.0" prefWidth="250" promptText="juanlopez@gmail.com"/>
+
+    <Label fx:id="lblNumber" text="Pone tu numero"/>
+    <TextField fx:id="Number" layoutX="100.0" layoutY="80.0" prefWidth="250" promptText="+505 8998 8888"/>
+
+    <Label fx:id="lblCIF" text="Pone tu CIF"/>
+    <TextField fx:id="CIF" layoutX="100.0" layoutY="80.0" prefWidth="250" promptText="26000000"/>
+
+    <Label fx:id="lblEnviado"/>
+    <Button text="Enviar" onAction="#onHelloButtonClick"/>
+
+</VBox>
