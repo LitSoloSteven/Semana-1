@@ -43,7 +43,7 @@ public class HelloApplication extends Application {
                 if (salario<12000){
                     PorcentajeBono = salario*0.1;
                 }
-                else if (salario>12000 && salario<20000){
+                else if (salario>=12000 && salario<20000){
                     PorcentajeBono = salario*0.05;
                 }
                 else {
